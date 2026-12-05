@@ -107,6 +107,9 @@ export const linter = defineConfig({
 		'vitest/no-conditional-in-test': 'off',
 		'vitest/no-hooks': 'off',
 		'vitest/no-importing-vitest-globals': 'off',
+		// Keep the individual block rules and let tests group their assertions for readability.
+		'vitest/padding-around-all': 'off',
+		'vitest/padding-around-expect-groups': 'off',
 		'vitest/prefer-describe-function-title': 'off',
 		'vitest/prefer-expect-assertions': 'off',
 		'vitest/prefer-lowercase-title': 'off',
