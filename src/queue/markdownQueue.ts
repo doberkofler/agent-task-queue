@@ -56,7 +56,7 @@ export class MarkdownQueue implements Queue {
 
 	private markDone(item: QueueItem): void {
 		const line = this.lines[item.position];
-		if (line === undefined || !line.startsWith('- [ ] ')) {
+		if (line?.startsWith('- [ ] ') !== true) {
 			throw new QueueError(`Queue item #${String(item.issue)} changed while it was running`);
 		}
 		this.lines[item.position] = `- [x] ${line.slice('- [ ] '.length)}`;
